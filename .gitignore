@@ -1,0 +1,12 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.log
+
+test-output/
+*.zip
+chrome-comparison.html
+live-run.html
